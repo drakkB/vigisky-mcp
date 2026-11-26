@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "fr.vigi-sky/vigisky",
+  "title": "Vigi-Sky",
+  "description": "Factual sky for AIs: ISS, auroras, ephemerides, archives, and light identification. Never confuses unexplained with extraterrestrial.",
+  "version": "2.9.1",
+  "websiteUrl": "https://vigi-sky.fr/mcp",
+  "repository": {
+    "url": "https://github.com/drakkB/vigisky-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://vigi-sky.fr/mcp"
+    }
+  ]
+}
