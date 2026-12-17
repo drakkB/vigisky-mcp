@@ -1,5 +1,7 @@
 # Vigi-Sky MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-drakkb-vigisky-mcp-0bc0b11c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-drakkb-vigisky-mcp-0bc0b11c)
+
 [![Vigi-Sky MCP server](https://glama.ai/mcp/servers/drakkB/vigisky-mcp/badges/score.svg)](https://glama.ai/mcp/servers/drakkB/vigisky-mcp)
 [![Vigi-Sky MCP connector](https://glama.ai/mcp/connectors/fr.vigi-sky/vigisky/badges/score.svg)](https://glama.ai/mcp/connectors/fr.vigi-sky/vigisky)
 
