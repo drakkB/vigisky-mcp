@@ -3,7 +3,7 @@
   "name": "com.vigi-sky/vigisky",
   "title": "Vigi-Sky (US & Global)",
   "description": "Factual US & global sky MCP (29 tools, no auth): 16,964 SGP4 ISS/Starlink, NOAA aurora & DE421.",
-  "version": "2.9.1",
+  "version": "2.9.2",
   "websiteUrl": "https://vigi-sky.com/mcp/en",
   "repository": {
     "url": "https://github.com/drakkB/vigisky-mcp",
